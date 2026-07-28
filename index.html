@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kotoba — Gizlilik Politikası</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --fg: #1c1917;
+        --muted: #57534e;
+        --bg: #fbf7f0;
+        --card: #fff;
+        --accent: #c2410c;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--fg);
+        line-height: 1.55;
+      }
+      main {
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+      }
+      h1 {
+        font-size: 1.65rem;
+        margin: 0 0 0.35rem;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 1.75rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin: 1.75rem 0 0.5rem;
+      }
+      p,
+      li {
+        color: var(--muted);
+        font-size: 0.98rem;
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      a {
+        color: var(--accent);
+      }
+      .card {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 1rem 1.1rem;
+        margin-top: 1rem;
+        box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Kotoba Gizlilik Politikası</h1>
+      <p class="meta">
+        Uygulama: Kotoba · Paket: app.sogames.kotoba<br />
+        Son güncelleme: 28 Temmuz 2026 · Geliştirici: SoGames
+      </p>
+
+      <div class="card">
+        <p>
+          Kotoba, Japonca öğrenmen için tasarlanmış bir eğitim uygulamasıdır.
+          Bu sayfa Google Play ve uygulama içi gizlilik bilgilendirmesi için
+          yayınlanmıştır.
+        </p>
+      </div>
+
+      <h2>1. Kimler içindir?</h2>
+      <p>
+        Kotoba bir çocuklara özel (Families) uygulama değildir. Birincil hedef
+        kitle 13 yaş ve üzeri dil öğrenenlerdir. Ebeveynler genç kullanıcılar
+        için hesap kullanımını gözetebilir.
+      </p>
+
+      <h2>2. Topladığımız veriler</h2>
+      <ul>
+        <li>
+          <strong>Yerel ilerleme:</strong> XP, seviye, tamamlanan üniteler,
+          ayarlar ve tercihler cihazında (AsyncStorage) saklanır.
+        </li>
+        <li>
+          <strong>Hesap (isteğe bağlı):</strong> Google veya e-posta ile giriş
+          yaparsan kimlik doğrulama bilgileri (e-posta, kullanıcı kimliği)
+          Supabase Auth üzerinden işlenir.
+        </li>
+        <li>
+          <strong>Profil:</strong> kullanıcı adı, görünen ad, yaş aralığı,
+          öğrenme hedefi, seçili ünvan, avatar tercihi.
+        </li>
+        <li>
+          <strong>Senkronlanan ilerleme:</strong> giriş yaptıysan ilerleme ve
+          rozet/ünvan durumu bulutta tutulabilir (sıralama ve cihazlar arası
+          devam için).
+        </li>
+        <li>
+          <strong>Pro / promo:</strong> Promo kod kullanımı sunucuda doğrulanır.
+          Mağaza içi satın alma şu an kapalıysa ödeme verisi toplanmaz; ileride
+          Google Play Billing açılırsa ödeme bilgilerini Google işler, biz kart
+          numarası saklamayız.
+        </li>
+      </ul>
+
+      <h2>3. Toplamadığımız / yapmadığımız şeyler</h2>
+      <ul>
+        <li>Mikrofon ile ses kaydı yapmayız (Japonca ses cihaz TTS ile okunur).</li>
+        <li>Reklam SDK’sı veya kişiselleştirilmiş reklam ağı kullanmayız.</li>
+        <li>Konum, rehber veya fotoğraf galerisine erişim istemeyiz.</li>
+        <li>Yazım çizimlerini üçüncü taraflarla paylaşmayız.</li>
+      </ul>
+
+      <h2>4. Veriyi neden kullanıyoruz?</h2>
+      <p>
+        Öğrenme ilerlemeni kaydetmek, hesabını senkronlamak, sıralamada seçili
+        ünvanını göstermek, Pro erişimini doğrulamak ve uygulamayı çalışır
+        tutmak için.
+      </p>
+
+      <h2>5. Saklama ve silme</h2>
+      <p>
+        Yerel veriyi Ayarlar → Sıfırlama ile silebilirsin. Hesabın varsa uzak
+        kopya da temizlenebilir. Gizlilik talepleri için
+        <a href="mailto:support@sogames.app">support@sogames.app</a>
+        adresine yazabilirsin.
+      </p>
+
+      <h2>6. Üçüncü taraflar</h2>
+      <ul>
+        <li>Supabase — kimlik doğrulama ve isteğe bağlı bulut senkronu</li>
+        <li>Google — Google ile giriş (seçersen) ve ileride Play Billing</li>
+        <li>Cihaz konuşma motoru — metinden sese (TTS)</li>
+      </ul>
+
+      <h2>7. Açık kaynak stroke verisi</h2>
+      <p>
+        Kana yazım stroke verisi kana-svg-data / AnimCJK kaynaklıdır
+        (LGPL-3.0-or-later). Ayrıntılar uygulama içi Lisanslar ekranında.
+      </p>
+
+      <h2>8. İletişim</h2>
+      <p>
+        SoGames · Kotoba<br />
+        E-posta:
+        <a href="mailto:support@sogames.app">support@sogames.app</a><br />
+        Paket adı: app.sogames.kotoba
+      </p>
+    </main>
+  </body>
+</html>
